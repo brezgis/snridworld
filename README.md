@@ -113,3 +113,7 @@ js/grid/main.js     rendering, snagents, smell, snabies, day and night, input
 ```
 
 It was spun out of snworld, a wall of ascii terrariums.
+
+## Licence
+
+The code is [MIT licensed](LICENSE).
