@@ -1,3 +1,5 @@
+<div align="center">
+
 # snridworld
 
 `_(@)"` This is a gridworld full of snails. It is a markov garden, drawn entirely in ascii, glyph by glyph on warm
@@ -5,12 +7,37 @@ dark earth, over soft washes of colour.
 
 **Play it at [snail.brezgis.com](https://snail.brezgis.com).**
 
-![A cucumber being dropped into the ascii garden, and Gerald the snail crawling over to eat it](screenshots/demo.webp)
+<img src="screenshots/demo.webp" alt="A cucumber being dropped into the ascii garden, and Gerald the snail crawling over to eat it" width="100%">
 
-| | |
-|---|---|
-| ![The value table and policy arrows of one snail, drawn over the garden](screenshots/beliefs.webp)<br>Press `v` to see what a snail believes about the garden. | ![An egg hatching into a small snail beside its parent](screenshots/hatching.webp)<br>An egg hatches into a snaby. |
-| ![The dark garden switching to a bright paper look](screenshots/paper.webp)<br>Press `d` for the old paper look. |  |
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<img src="screenshots/beliefs.webp" alt="The value table and policy arrows of one snail, drawn over the garden" width="100%">
+
+Press `v` to see what a snail believes about the garden.
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="screenshots/hatching.webp" alt="An egg hatching into a small snail beside its parent" width="100%">
+
+An egg hatches into a snaby.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+
+<img src="screenshots/paper.webp" alt="The dark garden switching to a bright paper look" width="50%">
+
+Press `d` for the old paper look.
+
+</td>
+</tr>
+</table>
 
 Everything in it is a little Markov process, including the tiles, the weather, the food, and the snails that live
 there. The snails are **snagents** (snail agents). Some of them plan with value iteration, some learn by bumping into
